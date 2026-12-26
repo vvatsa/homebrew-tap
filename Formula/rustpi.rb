@@ -1,28 +1,28 @@
 class Rustpi < Formula
   desc "Coding agent for the terminal, compatible with Pi"
   homepage "https://vvatsa.github.io/RustPi/"
-  version "0.17.1"
+  version "0.18.0"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://vvatsa.github.io/RustPi/download/rpi-aarch64-apple-darwin.tar.gz?v=#{version}"
-      sha256 "a5195054b0b0d4becebe9c35bea2f6a47742d4e9d738388009ac561d5c045990"
+      sha256 "1fc1b01c5650ba11e7cf1e5629f52d5c5697b6d645349cf732d3df8f08bb5251"
     end
     on_intel do
       url "https://vvatsa.github.io/RustPi/download/rpi-x86_64-apple-darwin.tar.gz?v=#{version}"
-      sha256 "f358255709b4dc07babde9de6b7084005d05ee7b4049925b986db28bade3526d"
+      sha256 "e5f112b3293dc8361f6c1d7d77bf43dbac31a93e95226546a1f04730f71e44c4"
     end
   end
 
   on_linux do
     on_arm do
       url "https://vvatsa.github.io/RustPi/download/rpi-aarch64-unknown-linux-musl.tar.gz?v=#{version}"
-      sha256 "a54cdfd2b39b35b86db00c93186be2e67c4251b248dcd97a0406a2d62d564c18"
+      sha256 "200b24c403b3164c3e89afccf6a7685a20d0e3078d054c8a52c8cc2440c77154"
     end
     on_intel do
       url "https://vvatsa.github.io/RustPi/download/rpi-x86_64-unknown-linux-musl.tar.gz?v=#{version}"
-      sha256 "b81f17b7e96c518e826df5a4e71044881a1339b396e22b2e05123fb0f17e8f2a"
+      sha256 "43d0f32292ceb7ff103e1bb8d4ab43b8a3492834b9d11e429eaac69e60afad29"
     end
   end
 

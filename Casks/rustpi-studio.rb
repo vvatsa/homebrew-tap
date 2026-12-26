@@ -1,6 +1,6 @@
 cask "rustpi-studio" do
-  version "0.17.1"
-  sha256 "0ed90e5bbf6da902834d5a57d1b7c33467507d0c75bc3d7ac409b9b61b026c47"
+  version "0.18.0"
+  sha256 "bb8eec0b5bd952f206bc1ae2cc19c0876e990035bc03d9f2483089ac4f3d05fa"
 
   url "https://vvatsa.github.io/RustPi/download/rpi-studio-aarch64-apple-darwin.tar.gz?v=#{version}"
   name "RustPi Studio"
